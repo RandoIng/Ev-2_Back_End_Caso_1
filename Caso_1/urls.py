@@ -5,4 +5,3 @@ urlpatterns = [
     path("admin/", admin.site.urls),
     path("", include("Sistema_de_Registro.urls")),
 ]
-
